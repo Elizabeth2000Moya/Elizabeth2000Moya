@@ -53,3 +53,36 @@ My technical interests focus on robotics, advanced control systems, industrial a
 ![State Estimation](https://img.shields.io/badge/State_Estimation-173B60?style=for-the-badge)
 ![Dynamic Modeling](https://img.shields.io/badge/Dynamic_Modeling-173B60?style=for-the-badge)
 ![Path Planning](https://img.shields.io/badge/Path_Planning-173B60?style=for-the-badge)
+
+
+---
+
+## 03 — Engineering Projects
+
+### Healthcare Technologies
+
+<table>
+  <tr>
+    <td width="30%">
+      <img src="./images/smart_hospital.png" width="100%">
+    </td>
+    <td>
+      <h3>Smart Hospital Automation</h3>
+      IoT-based automation system for hospital environments, integrating sensors and actuators for intelligent monitoring and control.
+      <br><br>
+      <b>Technologies:</b> ESP8266, IoT, Sensors, Automation.
+    </td>
+  </tr>
+  <tr>
+    <td width="30%">
+      <img src="./images/virtual_reality.png" width="100%">
+    </td>
+    <td>
+      <h3>Virtual Reality for Rehabilitation</h3>
+      Application of immersive virtual reality technologies to support physical rehabilitation.
+      <br><br>
+      <b>Technologies:</b> Virtual Reality, Rehabilitation, Healthcare Technologies.
+    </td>
+  </tr>
+</table>
+
