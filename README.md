@@ -76,7 +76,7 @@ My technical interests focus on robotics, advanced control systems, industrial a
   </tr>
   <tr>
     <td width="35%">
-      <img src="./realidad_virtual(1).png" width="100%" alt="Virtual Reality for Rehabilitation">
+      <img src="./virtual_reality.png" width="100%" alt="Virtual Reality for Rehabilitation">
     </td>
     <td>
       <h3>Virtual Reality for Rehabilitation</h3>
