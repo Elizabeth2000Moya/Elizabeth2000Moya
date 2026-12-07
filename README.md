@@ -87,3 +87,16 @@ My technical interests focus on robotics, advanced control systems, industrial a
   </tr>
 </table>
 
+
+
+---
+
+## 04 — Connect with Me
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/elizabeth-moya-rodr%C3%ADguez-5a05ab294">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
+
+
