@@ -89,6 +89,7 @@ My technical interests focus on robotics, advanced control systems, industrial a
 
 
 
+
 ---
 
 ## 04 — Connect with Me
@@ -96,6 +97,9 @@ My technical interests focus on robotics, advanced control systems, industrial a
 <p align="center">
   <a href="https://www.linkedin.com/in/elizabeth-moya-rodr%C3%ADguez-5a05ab294">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:elizabethmoyar@outlook.com">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email">
   </a>
 </p>
 
