@@ -55,6 +55,7 @@ My technical interests focus on robotics, advanced control systems, industrial a
 ![Path Planning](https://img.shields.io/badge/Path_Planning-173B60?style=for-the-badge)
 
 
+
 ---
 
 ## 03 — Engineering Projects
@@ -63,8 +64,8 @@ My technical interests focus on robotics, advanced control systems, industrial a
 
 <table>
   <tr>
-    <td width="30%">
-      <img src="./images/smart_hospital.png" width="100%">
+    <td width="35%">
+      <img src="./smart_hospital(1).png" width="100%" alt="Smart Hospital Automation">
     </td>
     <td>
       <h3>Smart Hospital Automation</h3>
@@ -74,8 +75,8 @@ My technical interests focus on robotics, advanced control systems, industrial a
     </td>
   </tr>
   <tr>
-    <td width="30%">
-      <img src="./images/virtual_reality.png" width="100%">
+    <td width="35%">
+      <img src="./realidad%20virtual(1).png" width="100%" alt="Virtual Reality for Rehabilitation">
     </td>
     <td>
       <h3>Virtual Reality for Rehabilitation</h3>
