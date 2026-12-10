@@ -1,17 +1,11 @@
 
-<p align="center">
-  <img src="./banner_github_1280x640.png" width="100%" alt="Healthcare Technologies">
-</p>
-
 <h1 align="center">Elizabeth Moya Rodríguez</h1>
 
-<h3 align="center">
-Robotics & Automation Engineering
-</h3>
+<h3 align="center">Robotics & Automation Engineering</h3>
 
 ---
 
-## 01 — About Me
+## About Me
 
 I am a Telecommunications and Electronics Engineer currently pursuing a Master's degree in Robotics and Automation Engineering at the University of Calabria, Italy.
 
@@ -19,7 +13,7 @@ My technical interests focus on robotics, advanced control systems, industrial a
 
 ---
 
-## 02 — Technical Skills
+## Technical Skills
 
 ### Programming Languages
 
@@ -54,45 +48,9 @@ My technical interests focus on robotics, advanced control systems, industrial a
 ![Dynamic Modeling](https://img.shields.io/badge/Dynamic_Modeling-173B60?style=for-the-badge)
 ![Path Planning](https://img.shields.io/badge/Path_Planning-173B60?style=for-the-badge)
 
-
-
 ---
 
-## 03 — Engineering Projects
-
-### Healthcare Technologies
-
-<table>
-  <tr>
-    <td width="35%">
-      <img src="./smart_hospital(1).png" width="100%" alt="Smart Hospital Automation">
-    </td>
-    <td>
-      <h3>Smart Hospital Automation</h3>
-      IoT-based automation system for hospital environments, integrating sensors and actuators for intelligent monitoring and control.
-      <br><br>
-      <b>Technologies:</b> ESP8266, IoT, Sensors, Automation.
-    </td>
-  </tr>
-  <tr>
-    <td width="35%">
-      <img src="./virtual_reality.png" width="100%" alt="Virtual Reality for Rehabilitation">
-    </td>
-    <td>
-      <h3>Virtual Reality for Rehabilitation</h3>
-      Application of immersive virtual reality technologies to support physical rehabilitation.
-      <br><br>
-      <b>Technologies:</b> Virtual Reality, Rehabilitation, Healthcare Technologies.
-    </td>
-  </tr>
-</table>
-
-
-
-
----
-
-## 04 — Connect with Me
+## Connect with Me
 
 <p align="center">
   <a href="https://www.linkedin.com/in/elizabeth-moya-rodr%C3%ADguez-5a05ab294">
@@ -101,6 +59,8 @@ My technical interests focus on robotics, advanced control systems, industrial a
   <a href="mailto:elizabethmoyar@outlook.com">
     <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="Email">
   </a>
+  <a href="https://www.instagram.com/liza.100000110111/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
 </p>
-
 
